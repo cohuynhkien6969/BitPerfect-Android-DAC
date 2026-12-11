@@ -15,16 +15,16 @@ if (keystorePropsFile.isFile) {
 android {
     namespace = "com.bitperfect.rootdac"
     compileSdk = 36
-    buildToolsVersion = "35.0.1"
-    ndkVersion = "27.0.12077973"
+    buildToolsVersion = "36.0.0"
+    ndkVersion = "28.2.13676358"
 
     defaultConfig {
         applicationId = "com.bitperfect.rootdac"
         // Android 14 (API 34) - Android 17 (pure AIDL audio stack)
         minSdk = 34
         targetSdk = 36
-        versionCode = 19
-        versionName = "1.1.1"
+        versionCode = 20
+        versionName = "1.1.1-autostart"
 
         ndk {
             // Target physical Android 14-17 arm64-v8a devices
